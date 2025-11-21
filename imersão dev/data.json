@@ -1,0 +1,155 @@
+[    
+    {
+        "nome": "The Witcher 3: Wild Hunt",
+        "ano": 2015,
+        "descricao": "Um RPG de mundo aberto aclamado pela crítica, onde você joga como Geralt de Rivia, um caçador de monstros.",
+        "link": "https://www.thewitcher.com/br/pt/witcher3",
+        "estrelas": 5,
+        "imagem": "images/the-witcher-3.jpg",
+        "generos": ["RPG", "Mundo Aberto", "Ação"]
+    },
+    {
+        "nome": "Red Dead Redemption 2",
+        "ano": 2018,
+        "descricao": "Uma épica história de vida e lealdade no Velho Oeste americano. Jogue como Arthur Morgan, um fora da lei em um mundo vasto e imersivo.",
+        "link": "https://www.rockstargames.com/br/reddeadredemption2",
+        "estrelas": 5,
+        "imagem": "images/red-dead-redemption-2.jpg",
+        "generos": ["Ação", "Aventura", "Mundo Aberto"]
+    },
+    {
+        "nome": "The Legend of Zelda: Breath of the Wild",
+        "ano": 2017,
+        "descricao": "Explore o vasto reino de Hyrule em uma aventura que quebra convenções. Resolva quebra-cabeças e enfrente inimigos em um mundo aberto.",
+        "link": "https://www.zelda.com/breath-of-the-wild/",
+        "estrelas": 5,
+        "imagem": "images/zelda-botw.jpg",
+        "generos": ["Aventura", "Mundo Aberto", "RPG"]
+    },
+    {
+        "nome": "Hades",
+        "ano": 2020,
+        "descricao": "Um roguelike de masmorras dos deuses gregos. Desafie o deus dos mortos enquanto você hack and slash sua saída do Submundo.",
+        "link": "https://www.supergiantgames.com/games/hades/",
+        "estrelas": 4,
+        "imagem": "images/hades.jpg",
+        "generos": ["Roguelike", "Ação", "Indie"]
+    },
+    {
+        "nome": "Stardew Valley",
+        "ano": 2016,
+        "descricao": "Crie a fazenda dos seus sonhos! Um RPG de simulação de fazenda com infinitas possibilidades, de cultivo a relacionamentos.",
+        "link": "https://www.stardewvalley.net/",
+        "estrelas": 4,
+        "imagem": "images/stardew-valley.jpg",
+        "generos": ["Simulação", "RPG", "Indie"]
+    },
+    {
+        "nome": "Elden Ring",
+        "ano": 2022,
+        "descricao": "Um RPG de ação de fantasia sombria. Atravesse as Terras Intermédias para se tornar o Lorde Prístino em um mundo criado por Hidetaka Miyazaki e George R. R. Martin.",
+        "link": "https://pt.bandainamcoent.eu/elden-ring/elden-ring",
+        "estrelas": 5,
+        "imagem": "images/elden-ring.jpg",
+        "generos": ["RPG", "Ação", "Mundo Aberto"]
+    },
+    {
+        "nome": "Cyberpunk 2077",
+        "ano": 2020,
+        "descricao": "Um RPG de ação e aventura em mundo aberto ambientado em Night City, uma megalópole obcecada por poder, glamour e modificação corporal.",
+        "link": "https://www.cyberpunk.net/br/pt-br/",
+        "estrelas": 3,
+        "imagem": "images/cyberpunk-2077.jpg",
+        "generos": ["RPG", "Ação", "Mundo Aberto"]
+    },
+    {
+        "nome": "Hollow Knight",
+        "ano": 2017,
+        "descricao": "Explore um vasto reino em ruínas de insetos e heróis. Um jogo de ação e aventura 2D no estilo Metroidvania com combate desafiador.",
+        "link": "https://www.hollowknight.com/",
+        "estrelas": 5,
+        "imagem": "images/hollow-knight.jpg",
+        "generos": ["Metroidvania", "Indie", "Ação", "Aventura"]
+    },
+    {
+        "nome": "Celeste",
+        "ano": 2018,
+        "descricao": "Ajude Madeline a sobreviver aos seus demônios internos em sua jornada até o topo da Montanha Celeste, neste jogo de plataforma super afiado.",
+        "link": "https://www.celestegame.com/",
+        "estrelas": 5,
+        "imagem": "images/celeste.jpg",
+        "generos": ["Plataforma", "Indie", "Aventura"]
+    },
+    {
+        "nome": "God of War",
+        "ano": 2018,
+        "descricao": "Vivendo como um homem fora da sombra dos deuses, Kratos deve se adaptar a terras desconhecidas e uma segunda chance de ser pai.",
+        "link": "https://www.playstation.com/pt-br/games/god-of-war/",
+        "estrelas": 5,
+        "imagem": "images/god-of-war.jpg",
+        "generos": ["Ação", "Aventura", "RPG"]
+    },
+    {
+        "nome": "Minecraft",
+        "ano": 2011,
+        "descricao": "Um jogo sobre colocar blocos e viver aventuras. Explore mundos gerados aleatoriamente e construa coisas incríveis.",
+        "link": "https://www.minecraft.net/pt-br",
+        "estrelas": 5,
+        "imagem": "images/minecraft.jpg",
+        "generos": ["Sandbox", "Sobrevivência", "Mundo Aberto"]
+    },
+    {
+        "nome": "Portal 2",
+        "ano": 2011,
+        "descricao": "Um jogo de quebra-cabeça em primeira pessoa aclamado pela crítica, com uma jogabilidade inovadora, história e música.",
+        "link": "https://www.thinkwithportals.com/",
+        "estrelas": 5,
+        "imagem": "images/portal-2.jpg",
+        "generos": ["Puzzle", "Plataforma", "Ficção Científica"]
+    },
+    {
+        "nome": "Disco Elysium",
+        "ano": 2019,
+        "descricao": "Um RPG inovador de mundo aberto. Você é um detetive com um sistema de habilidades único à sua disposição e um quarteirão inteiro para desvendar.",
+        "link": "https://discoelysium.com/",
+        "estrelas": 5,
+        "imagem": "images/disco-elysium.jpg",
+        "generos": ["RPG", "Indie", "Aventura"]
+    },
+    {
+        "nome": "It Takes Two",
+        "ano": 2021,
+        "descricao": "Embarque na jornada mais maluca da sua vida em It Takes Two, uma aventura de plataforma cooperativa que revoluciona o gênero.",
+        "link": "https://www.ea.com/pt-br/games/it-takes-two",
+        "estrelas": 5,
+        "imagem": "images/it-takes-two.jpg",
+        "generos": ["Cooperativo", "Plataforma", "Aventura"]
+    },
+    {
+        "nome": "Baldur's Gate 3",
+        "ano": 2023,
+        "descricao": "Reúna seu grupo e retorne aos Reinos Esquecidos em um conto de companheirismo e traição, sacrifício e sobrevivência, e a atração do poder absoluto.",
+        "link": "https://baldursgate3.game/",
+        "estrelas": 5,
+        "imagem": "images/baldurs-gate-3.jpg",
+        "generos": ["RPG", "Estratégia", "Aventura"]
+    },
+    {
+        "nome": "The Last of Us Part I",
+        "ano": 2022,
+        "descricao": "Experimente a narrativa emocionante e os personagens inesquecíveis de The Last of Us, vencedor de mais de 200 prêmios de Jogo do Ano, agora reconstruído para o PlayStation 5.",
+        "link": "https://www.playstation.com/pt-br/games/the-last-of-us-part-i/",
+        "estrelas": 5,
+        "imagem": "images/the-last-of-us-part-1.jpg",
+        "generos": ["Ação", "Aventura", "Sobrevivência"]
+    },
+    {
+        "nome": "Outer Wilds",
+        "ano": 2019,
+        "descricao": "Explore um sistema solar preso em um loop temporal infinito. Um mistério de mundo aberto sobre um sistema solar que você pode explorar como quiser.",
+        "link": "https://www.mobiusdigitalgames.com/outer-wilds.html",
+        "estrelas": 5,
+        "imagem": "images/outer-wilds.jpg",
+        "generos": ["Aventura", "Exploração", "Puzzle", "Indie"]
+    }
+]
